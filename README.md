@@ -16,6 +16,7 @@ The solution is organized into Domain (workflow rules), Application (DTOs), Infr
 ## Prerequisites
 
 - .NET 10 SDK
+- Windows: winget install Microsoft.DotNet.SDK.10
 - Node.js and npm only if you want to run the optional React UI
 
 ## Run the API
