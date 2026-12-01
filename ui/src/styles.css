@@ -1,6 +1,101 @@
-:root { font-family: system-ui, sans-serif; color: #17202a; background: #f6f8fa; }
-body { margin: 0; } main { max-width: 960px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 1px 4px #0002; }
-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; } header h1 { margin: 0; flex: 1; }
-label { display: inline-flex; flex-direction: column; gap: .35rem; margin: .5rem .75rem .5rem 0; } input, select, textarea, button { font: inherit; padding: .45rem; } textarea { min-height: 5rem; }
-button { cursor: pointer; margin-right: .4rem; } button:disabled { cursor: not-allowed; opacity: .6; } table { width: 100%; border-collapse: collapse; margin-top: .75rem; } th, td { text-align: left; padding: .6rem; border-bottom: 1px solid #d0d7de; } td button { margin-left: .5rem; }
-section { margin-top: 1.5rem; padding-top: .5rem; border-top: 1px solid #d0d7de; } .workflow { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; } .workflow section { min-width: 0; margin-top: 0; padding: 1rem; border: 1px solid #d0d7de; border-radius: 6px; } .workflow label, .workflow select { box-sizing: border-box; max-width: 100%; } .workflow select { width: 100%; } .notice { color: #067647; } .error { color: #b42318; } .login { max-width: 360px; } .login form { display: grid; }
+:root {
+  font-family: system-ui, sans-serif;
+  color: #17202a;
+  background: #f6f8fa;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px #0002;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+header h1 {
+  margin: 0;
+  flex: 1;
+}
+label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0.5rem 0.75rem 0.5rem 0;
+}
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  padding: 0.45rem;
+}
+textarea {
+  min-height: 5rem;
+}
+button {
+  cursor: pointer;
+  margin-right: 0.4rem;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+}
+th,
+td {
+  text-align: left;
+  padding: 0.6rem;
+  border-bottom: 1px solid #d0d7de;
+}
+td button {
+  margin-left: 0.5rem;
+}
+section {
+  margin-top: 1.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #d0d7de;
+}
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.workflow section {
+  min-width: 0;
+  margin-top: 0;
+  padding: 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+}
+.workflow label,
+.workflow select {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.workflow select {
+  width: 100%;
+}
+.notice {
+  color: #067647;
+}
+.error {
+  color: #b42318;
+}
+.login {
+  max-width: 360px;
+}
+.login form {
+  display: grid;
+}
