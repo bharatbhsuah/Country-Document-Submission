@@ -1,0 +1,22 @@
+bin/
+obj/
+.dotnet/
+.nuget/
+.appdata/
+.localappdata/
+src/CountryDocs.Api/countrydocs.db
+src/CountryDocs.Api/countrydocs.db-*
+
+# Visual Studio temporary files
+.vs/
+**/.vs/
+
+# Build folders
+[Bb]in/
+[Oo]bj/
+ui/node_modules/
+ui/dist/
+
+# User-specific files
+*.user
+*.suo
